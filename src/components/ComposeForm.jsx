@@ -61,20 +61,20 @@ localStorage.setItem("emails", JSON.stringify(existingEmails));
         placeholder="To"
         value={to}
         onChange={(e) => setTo(e.target.value)}
-        className="w-full border p-2"
+        className="w-2/3 border p-2"
       />
       <input
         type="text"
         placeholder="Subject"
         value={subject}
         onChange={(e) => setSubject(e.target.value)}
-        className="w-full border p-2"
+        className="w-2/3 border p-2"
       />
       <textarea
         placeholder="Message"
         value={message}
         onChange={(e) => setMessage(e.target.value)}
-        className="w-full border p-2 h-40"
+        className="w-2/3 border p-2 h-40"
       />
 
       <div className="flex gap-2">

@@ -9,12 +9,13 @@ import Sent from "./pages/Sent";
 import Draft from "./pages/Draft";
 import Trash from "./pages/Trash";
 import ComposeForm from "./components/ComposeForm";
-import Nav from "./components/nav/Nav"
+import Nav from "./components/nav/Nav";
+// import Footer from "./components/footer"
 
 function App() {
   return (
     <BrowserRouter>
-      <div className="flex flex-col min-h-screen">
+      <div className="flex flex-col min-h-screen overflow-hidden">
         <Nav /> {/*  Always visible at the top */}
 
         <div className="flex flex-1">
@@ -29,6 +30,7 @@ function App() {
             </Routes>
           </div>
         </div>
+        {/* <Footer /> */}
       </div>
     </BrowserRouter>
   );
